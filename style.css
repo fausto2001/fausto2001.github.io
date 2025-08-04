@@ -1,0 +1,7 @@
+.card-img-top-resto {
+  max-width: 200px;
+  width: 100%;  /* que se reduzca si el contenedor es más chico */
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}

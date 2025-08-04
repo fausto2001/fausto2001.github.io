@@ -1,1 +1,98 @@
-"Hello World" 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fausto Panello - Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Fausto Panello</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobremi">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="cv.pdf" target="_blank">CV</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="bg-light text-center py-5">
+  <div class="container">
+    <h1 class="display-4">¡Hola! Soy Fausto Panello</h1>
+    <p class="lead">Desarrollador Full Stack / Backend con experiencia en apps móviles y web</p>
+    <a href="https://github.com/fausto2001" class="btn btn-dark me-2" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/fausto-panello-38532a1b6" class="btn btn-outline-dark" target="_blank">LinkedIn</a>
+  </div>
+</header>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="mb-4">Proyectos destacados</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <img src="assets/resto.png" class="card-img-top-resto" alt="App restaurante">
+          <div class="card-body">
+            <h5 class="card-title">App para restaurantes</h5>
+            <p class="card-text">Flutter + Firebase. Escaneo QR, login, pagos, panel admin. Diseño y desarrollo completo.</p>
+            <a href="https://github.com/fausto2001/sabor-criollo-2024" class="btn btn-primary" target="_blank">Ver en GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100">
+          <img src="assets/clinica.png" class="card-img-top" alt="Web clínica">
+          <div class="card-body">
+            <h5 class="card-title">Web clínica online</h5>
+            <p class="card-text">Angular + Node.js + MongoDB. Sistema de turnos, notificaciones por email, login y paneles para usuarios y médicos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="sobremi" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4">Sobre mí</h2>
+    <p>Soy desarrollador full stack y backend con base técnica sólida, experiencia real en proyectos web y móviles, y pasión por resolver problemas con tecnología. Me especializo en .NET, Node.js, Flutter, bases de datos SQL/NoSQL y metodologías ágiles.</p>
+    <p>Además, tengo un fuerte interés en UI/UX, habiendo diseñado interfaces completas para apps reales priorizando usabilidad, rendimiento y simplicidad.</p>
+    <p>Inglés fluido (C2), excelente comunicación y muchas ganas de aportar en equipos colaborativos.</p>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Contacto</h2>
+    <p>Podés escribirme a: <strong><a href="mailto:faustopanello2017@gmail.com">faustopanello2017@gmail.com</a></strong></p>
+    <p>O contactarme por <a href="https://linkedin.com/in/fausto-panello-38532a1b6" target="_blank">LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <div class="container">
+    <small>&copy; 2025 Fausto Panello. Todos los derechos reservados.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
